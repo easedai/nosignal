@@ -1,6 +1,8 @@
 name: Browser and server regression tests
 
 on:
+  push:
+    branches: [verify/browser-matrix]
   pull_request:
   schedule:
     - cron: '43 3 * * *'
